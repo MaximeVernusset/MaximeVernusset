@@ -16,10 +16,6 @@
 
 <br>
 
-<img alt="Trophies" src="https://github-profile-trophy.vercel.app/?username=MaximeVernusset&theme=juicyfresh&no-bg=false&no-frame=true&rank=-C&rank=-B" />
-
-<br>
-
 <img alt="Streaks stats" src="https://github-readme-streak-stats.herokuapp.com/?user=MaximeVernusset&" />
 
 <picture>
